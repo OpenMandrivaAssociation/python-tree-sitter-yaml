@@ -12,7 +12,6 @@ BuildRequires:	python
 BuildRequires:	pkgconfig(python3)
 BuildRequires:	python%{pyver}dist(pip)
 BuildRequires:	python%{pyver}dist(setuptools)
-BuildRequires:	clang
 Requires:	python%{pyver}dist(tree-sitter)
 
 %description
